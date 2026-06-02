@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://kajiru44.github.io/gadgetflow/sitemap.xml
